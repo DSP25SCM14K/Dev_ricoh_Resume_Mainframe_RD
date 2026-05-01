@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Dev Kumar portfolio focused on mainframe R&D, z/OS debugging, low-level systems software, and production-quality engineering."
+    />
+    <title>Dev Kumar | Mainframe R&amp;D Systems Software</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grid-backdrop" aria-hidden="true"></div>
+    <div class="scanline" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <nav class="nav">
+        <a class="brand" href="#top" aria-label="Dev Kumar home">
+          <span class="brand-mark">DK</span>
+          <span>Dev Kumar</span>
+        </a>
+        <div class="nav-links" aria-label="Primary navigation">
+          <a href="#systems">Systems</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#research">Research</a>
+        </div>
+        <a class="nav-action" href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section">
+        <div class="section-inner hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">z/OS systems software / R&amp;D engineering / diagnostic discipline</p>
+            <h1>
+              I build system software that is
+              <span id="dynamicText" class="dynamic-text">root caused to the byte.</span>
+            </h1>
+            <p class="hero-lede">
+              Mainframe-minded engineer working across COBOL, PLX, Assembler, C/C++, Python, and distributed
+              services. I like the hard layer where logs are not enough, traces matter, and quality comes from
+              understanding how the system actually fails.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="#projects">View Projects</a>
+              <a class="button ghost" href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">LeetCode</a>
+            </div>
+          </div>
+
+          <div class="terminal-card reveal" aria-label="Animated systems console">
+            <div class="terminal-top">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="terminal-lines">
+              <p><span>TRACE</span> collect dump, registers, job context</p>
+              <p><span>ANALYZE</span> isolate cross-platform failure path</p>
+              <p><span>FIX</span> PLX / Assembler / service boundary</p>
+              <p><span>VERIFY</span> unit, integration, regression evidence</p>
+              <p><span>DOC</span> leave the next engineer a clean map</p>
+            </div>
+            <div class="signal-stack" aria-hidden="true">
+              <div class="signal-row">
+                <span>JCL</span>
+                <span>COBOL</span>
+                <span>PLX</span>
+                <span>ASM</span>
+              </div>
+              <div class="signal-meter">
+                <span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="metric-band" aria-label="Career impact highlights">
+        <div class="metric">
+          <strong>99.99%</strong>
+          <span>uptime achieved</span>
+        </div>
+        <div class="metric">
+          <strong>40%</strong>
+          <span>throughput improvement</span>
+        </div>
+        <div class="metric">
+          <strong>30%</strong>
+          <span>reliability lift</span>
+        </div>
+        <div class="metric">
+          <strong>8+</strong>
+          <span>engineers coordinated</span>
+        </div>
+      </section>
+
+      <section id="systems" class="section systems-section">
+        <div class="section-inner">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Operating close to the machine</p>
+            <h2>From symptom to durable fix</h2>
+            <p>
+              The best system work starts with humility: reproduce the issue, follow the evidence, understand the
+              architecture, and make the fix measurable. That habit shows up in how I design, debug, test, and document.
+            </p>
+          </div>
+
+          <div class="diagram-panel reveal">
+            <svg class="system-diagram" viewBox="0 0 1120 520" role="img" aria-labelledby="diagramTitle diagramDesc">
+              <title id="diagramTitle">System-level diagnostic and delivery loop</title>
+              <desc id="diagramDesc">
+                Diagram showing input jobs and data streams flowing into a z/OS core, through tracing and root cause
+                analysis, into tested fixes, documentation, and release quality.
+              </desc>
+              <defs>
+                <linearGradient id="flowGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#20d7c8" />
+                  <stop offset="52%" stop-color="#f2c94c" />
+                  <stop offset="100%" stop-color="#7aa7ff" />
+                </linearGradient>
+                <filter id="glow">
+                  <feGaussianBlur stdDeviation="5" result="coloredBlur" />
+                  <feMerge>
+                    <feMergeNode in="coloredBlur" />
+                    <feMergeNode in="SourceGraphic" />
+                  </feMerge>
+                </filter>
+              </defs>
+
+              <path
+                class="flow-line"
+                d="M100 258 C225 145, 350 150, 474 252 S727 371, 883 260 C935 220, 978 200, 1030 184"
+              />
+              <path class="branch-line" d="M540 260 C520 350, 456 394, 365 405" />
+              <path class="branch-line secondary" d="M705 310 C748 400, 840 420, 932 385" />
+
+              <g class="node teal" transform="translate(44 190)">
+                <rect width="190" height="128" rx="8" />
+                <text x="95" y="48" text-anchor="middle">Input jobs</text>
+                <text x="95" y="80" text-anchor="middle">spool | API | streams</text>
+              </g>
+
+              <g class="node gold" transform="translate(286 112)">
+                <rect width="202" height="136" rx="8" />
+                <text x="101" y="50" text-anchor="middle">z/OS core</text>
+                <text x="101" y="84" text-anchor="middle">COBOL | PLX | ASM</text>
+              </g>
+
+              <g class="node green" transform="translate(548 196)">
+                <rect width="222" height="138" rx="8" />
+                <text x="111" y="48" text-anchor="middle">Diagnostic loop</text>
+                <text x="111" y="82" text-anchor="middle">trace | dump | RCA</text>
+              </g>
+
+              <g class="node blue" transform="translate(814 292)">
+                <rect width="206" height="128" rx="8" />
+                <text x="103" y="48" text-anchor="middle">Verified fix</text>
+                <text x="103" y="80" text-anchor="middle">test | tune | review</text>
+              </g>
+
+              <g class="node pink" transform="translate(910 108)">
+                <rect width="178" height="126" rx="8" />
+                <text x="89" y="48" text-anchor="middle">Release notes</text>
+                <text x="89" y="80" text-anchor="middle">docs | handoff</text>
+              </g>
+
+              <g class="note" transform="translate(230 378)">
+                <rect width="270" height="70" rx="8" />
+                <text x="24" y="31">FAVORITE WORK</text>
+                <text x="24" y="54">turn one strange failure into reusable knowledge</text>
+              </g>
+            </svg>
+          </div>
+
+          <div class="craft-grid">
+            <article class="craft-card reveal">
+              <span class="craft-index">01</span>
+              <h3>Debug before guessing</h3>
+              <p>
+                I start with reproducibility, job context, traces, dumps, and instrumentation so the fix answers the
+                actual failure mode instead of the loudest symptom.
+              </p>
+            </article>
+            <article class="craft-card reveal">
+              <span class="craft-index">02</span>
+              <h3>Preserve reliability while modernizing</h3>
+              <p>
+                COBOL-style procedural clarity, Assembler-level awareness, and modern service boundaries can coexist
+                when interfaces are explicit and tests protect behavior.
+              </p>
+            </article>
+            <article class="craft-card reveal">
+              <span class="craft-index">03</span>
+              <h3>Write for the next incident</h3>
+              <p>
+                Documentation is part of the fix. I leave architecture notes, risk decisions, and validation evidence
+                where teammates can actually use them.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section experience-section">
+        <div class="section-inner">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Professional experience</p>
+            <h2>Systems work with ownership from diagnosis to delivery</h2>
+          </div>
+
+          <div class="timeline">
+            <article class="timeline-item reveal">
+              <div class="timeline-meta">
+                <span>Mar 2025 - Present</span>
+                <strong>Sprouts AI</strong>
+              </div>
+              <div class="timeline-content">
+                <h3>Advisory Software Engineer (R&amp;D)</h3>
+                <p class="location">Chicago, IL</p>
+                <ul>
+                  <li>
+                    Developed and debugged high-level applications on z/OS using PLX and Assembler, performing
+                    deep-dive root cause analysis on complex system-level issues across mission-critical backend
+                    services and leading resolution of architectural defects.
+                  </li>
+                  <li>
+                    Led components of major R&amp;D projects, owning feature development from design through testing
+                    and delivery, maintaining top-tier quality standards and producing detailed technical documentation
+                    for each system component.
+                  </li>
+                  <li>
+                    Applied COBOL-style procedural logic and low-level Assembler optimizations alongside modern
+                    Python/FastAPI services, ensuring efficient cross-platform interoperability and eliminating
+                    processing bottlenecks in data-intensive workflows.
+                  </li>
+                  <li>
+                    Collaborated with a cross-functional engineering team to innovate platform services, contributing
+                    architectural insights, participating in code reviews, and independently driving investigation of
+                    complex system failures end-to-end.
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="timeline-item reveal">
+              <div class="timeline-meta">
+                <span>Apr 2024 - Aug 2024</span>
+                <strong>Resilience Inc</strong>
+              </div>
+              <div class="timeline-content">
+                <h3>Software Engineer</h3>
+                <p class="location">Chicago, IL</p>
+                <ul>
+                  <li>
+                    Performed systematic root cause analysis and deep-dive debugging of high-traffic backend application
+                    components, applying structured diagnostic methodologies to identify and resolve latency, stability,
+                    and data integrity issues in production systems.
+                  </li>
+                  <li>
+                    Led development of key application components with a detail-first mindset, authored thorough
+                    technical documentation, maintained quality compliance standards, and contributed to automated
+                    testing pipelines that improved overall system reliability by 30%.
+                  </li>
+                  <li>
+                    Collaborated across engineering, QA, and product teams in a highly collaborative environment,
+                    working independently on assigned workstreams while maintaining clear communication on progress,
+                    risks, and technical decisions.
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="timeline-item reveal">
+              <div class="timeline-meta">
+                <span>Aug 2021 - Aug 2023</span>
+                <strong>TATA Steel</strong>
+              </div>
+              <div class="timeline-content">
+                <h3>Software Engineer / IT Project Manager</h3>
+                <p class="location">India</p>
+                <ul>
+                  <li>
+                    Developed, tested, and debugged enterprise-grade applications using COBOL, PLX, and Assembler on
+                    z/OS mainframe infrastructure, integrating industrial monitoring systems and performing root cause
+                    analysis on complex, mission-critical processing failures.
+                  </li>
+                  <li>
+                    Led components of major platform modernization projects, architecting mainframe-to-cloud migration
+                    paths, bridging legacy z/OS application logic with Java microservices, and maintaining strict
+                    quality standards throughout the SDLC.
+                  </li>
+                  <li>
+                    Conducted deep-dive root cause analysis on real-time manufacturing system failures, diagnosing
+                    low-level system architecture issues and documenting findings to prevent recurrence, improving
+                    system throughput by 40% and achieving 99.99% uptime.
+                  </li>
+                  <li>
+                    Drove Agile delivery practices across 8+ engineers, established CI/CD pipelines, and maintained
+                    detailed technical documentation libraries, ensuring team-wide adherence to quality and compliance
+                    standards.
+                  </li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section skill-section">
+        <div class="section-inner skill-layout">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Working set</p>
+            <h2>Tools I reach for when reliability matters</h2>
+          </div>
+          <div class="skill-cloud reveal" aria-label="Technical skills">
+            <span>z/OS</span>
+            <span>COBOL</span>
+            <span>PLX</span>
+            <span>Assembler</span>
+            <span>JCL</span>
+            <span>C</span>
+            <span>C++17</span>
+            <span>Python</span>
+            <span>FastAPI</span>
+            <span>Java</span>
+            <span>DB2</span>
+            <span>Oracle</span>
+            <span>Linux/UNIX</span>
+            <span>Shell</span>
+            <span>CI/CD</span>
+            <span>Jenkins</span>
+            <span>Docker</span>
+            <span>Kubernetes</span>
+            <span>JUnit</span>
+            <span>PyTest</span>
+            <span>RCA</span>
+            <span>Documentation</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section projects-section">
+        <div class="section-inner">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Selected projects</p>
+            <h2>Systems, low-level work, data pipelines, and applied products</h2>
+          </div>
+
+          <div class="project-grid">
+            <article class="project-card reveal">
+              <div class="project-topline">C | Linux kernel | synchronization</div>
+              <h3>Character Device Driver</h3>
+              <p>
+                Kernel-space device driver covering module lifecycle, kernel/user I/O, semaphore synchronization, and
+                proc filesystem debugging, built around the same discipline needed for low-level system code.
+              </p>
+              <div class="project-links">
+                <a class="project-link source-link" href="https://github.com/devthedevil/Character-Device-Driver" target="_blank" rel="noreferrer">View source</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-topline">Operating systems | scheduling | memory</div>
+              <h3>EXPERIMENTAL OPERATING SYSTEM</h3>
+              <p>
+                Operating-system lab work exploring process control, memory layout, file-system concepts, and system
+                calls with an implementation-first approach to internals.
+              </p>
+              <div class="project-links">
+                <a class="project-link source-link" href="https://github.com/devthedevil/EXPOS" target="_blank" rel="noreferrer">View source</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-topline">Hardware | ISA | Verilog-style logic</div>
+              <h3>16-Bit RISC Processor</h3>
+              <p>
+                Processor design project mapping instruction behavior, datapath control, and hardware-level execution
+                decisions into a working lab implementation.
+              </p>
+              <div class="project-links">
+                <a class="project-link source-link" href="https://github.com/devthedevil/Hardware-lab" target="_blank" rel="noreferrer">View source</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-topline">C++ | multicast | market data</div>
+              <h3>CME MDP 3.0 Multicast Feed Handler</h3>
+              <p>
+                Low-latency feed-handler work for decoding structured multicast market data, focused on deterministic
+                processing, protocol discipline, and performance-aware C++.
+              </p>
+              <div class="project-links">
+                <a class="project-link source-link" href="https://github.com/devthedevil/CME-Multicast-Market-Data-Feed-Handler-C-" target="_blank" rel="noreferrer">View source</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-topline">PySpark | Kafka | AWS</div>
+              <h3>Real-time Stock Market Analysis Pipeline</h3>
+              <p>
+                Streaming market-data pipeline with Kafka ingestion, PySpark Structured Streaming, and cloud storage
+                layers, emphasizing reliability, freshness, and operational observability.
+              </p>
+              <div class="project-links">
+                <a class="project-link source-link" href="https://github.com/devthedevil/Realtime-Stock-Market-Analysis" target="_blank" rel="noreferrer">View source</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-topline">Commerce AI | webhooks | retrieval</div>
+              <h3>AskMyStore</h3>
+              <p>
+                Shopify-integrated RAG application using LangChain/LangGraph, webhooks, vector search, and fast
+                customer-facing responses over product and store data.
+              </p>
+              <div class="project-links">
+                <a class="project-link demo-link" href="https://askmystore.vercel.app/" target="_blank" rel="noreferrer">Open demo</a>
+                <a class="project-link source-link" href="https://github.com/devthedevil/AskMyStore" target="_blank" rel="noreferrer">View source</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-topline">Trading | dashboard | signals</div>
+              <h3>TradeSentinel</h3>
+              <p>
+                Market-aware trading dashboard focused on signal visibility, portfolio state, and practical decision
+                support for active monitoring workflows.
+              </p>
+              <div class="project-links">
+                <a class="project-link demo-link" href="https://tradesentinel.vercel.app/" target="_blank" rel="noreferrer">Open demo</a>
+                <a class="project-link source-link" href="https://github.com/devthedevil/tradesentinel" target="_blank" rel="noreferrer">View source</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-topline">MERN | realtime | MongoDB</div>
+              <h3>STRANGERS</h3>
+              <p>
+                Social platform with event-driven backend behavior, real-time messaging, MongoDB persistence, and
+                JSON-based API design.
+              </p>
+              <div class="project-links">
+                <a class="project-link source-link" href="https://github.com/devthedevil/Strangers" target="_blank" rel="noreferrer">View source</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-topline">LangChain | Streamlit | search</div>
+              <h3>LangChain Chat with Search</h3>
+              <p>
+                Chat application combining LangChain agents, live search, and Streamlit UX to reason over changing
+                information sources.
+              </p>
+              <div class="project-links">
+                <a class="project-link source-link" href="https://github.com/devthedevil/LangChain-Chat-with-Search" target="_blank" rel="noreferrer">View source</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="research" class="section research-section">
+        <div class="section-inner research-grid">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Research and learning</p>
+            <h2>Evidence, experiments, and careful comparison</h2>
+            <p>
+              The same instinct behind debugging shows up in research: compare approaches, measure behavior, and make
+              the tradeoffs plain enough that another engineer can build on them.
+            </p>
+          </div>
+          <div class="research-cards">
+            <article class="research-card reveal">
+              <h3>IEEE Publication</h3>
+              <p>
+                Comparative study of movie recommendation systems using feature engineering and improved error
+                functions across collaborative, content-based, and hybrid methods.
+              </p>
+              <div class="project-links">
+                <a class="project-link demo-link" href="https://ieeexplore.ieee.org/document/10094480" target="_blank" rel="noreferrer">Open paper</a>
+                <a class="project-link source-link" href="https://github.com/devthedevil/Comparative-Study-of-Movie-Recommendation-System/blob/main/Netflix_Movie.ipynb" target="_blank" rel="noreferrer">View source</a>
+              </div>
+            </article>
+            <article class="research-card reveal">
+              <h3>Certificate</h3>
+              <p>
+                Supporting credential linked with the publication and project work, included as verification for the
+                research artifact.
+              </p>
+              <div class="project-links">
+                <a class="project-link demo-link" href="https://drive.google.com/file/d/1rayr6Cht6quyLUJOXWOAcBi_rxQp2Ol0/view" target="_blank" rel="noreferrer">View certificate</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section close-section">
+        <div class="section-inner close-card reveal">
+          <p class="eyebrow">What I keep coming back to</p>
+          <h2>Reliable systems are built by engineers who stay curious after the first answer.</h2>
+          <p>
+            I like software that rewards patience: a failing job, a strange dump, a protocol boundary, a kernel module,
+            a platform migration. The work becomes satisfying when the explanation is precise and the fix is boring in
+            production.
+          </p>
+          <a class="button primary" href="https://github.com/devthedevil" target="_blank" rel="noreferrer">View GitHub</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Dev Kumar</span>
+      <span>Mainframe R&amp;D systems software portfolio</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
